@@ -2,4 +2,7 @@
 
 ## Here I will post talks and useful pointers for you at NERSC.
 
-First talk can be found here: https://c3.lbl.gov/nugent/talks/astro250/
+The first talk can be found here: https://c3.lbl.gov/nugent/talks/astro250/NERSC-Overview-Astro250.pdf
+
+The next talk on unix at NERSC can be found here: https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_1.pdf
+
