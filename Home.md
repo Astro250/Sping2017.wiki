@@ -10,6 +10,8 @@ OK, for those of you who are not so familiar with ssh, [here](https://wiki.archl
 
 For those of you into either CMB and/or astro image processing, I highly recommend Ted Kisner's HPCPorts modules at NERSC. You can read up about it [here](https://theodorekisner.com/software/hpcports/).
 
-Final thought on unix [here]:(https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_2.pdf) and the brief overview of slurm by Helen He [here](https://c3.lbl.gov/nugent/talks/astro250/SLURM-NUG-Nov2015.pdf).
+Final thoughts on unix [here]:(https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_2.pdf) and the brief overview of slurm by Helen He [here](https://c3.lbl.gov/nugent/talks/astro250/SLURM-NUG-Nov2015.pdf).
 
-Finally, you folks should be using NX to accelerate your X-Windows to NERSC and to keep a virtual desktop open while you work on things over days. Go to the [NERSC homepage](http://www.nersc.gov) and log in in the upper right with your nim account and passwd. Then you can go to this [page](http://www.nersc.gov/users/connecting-to-nersc/using-nx) and follow the instructions for downloading, installing and using NX.
+Also, you folks should be using NX to accelerate your X-Windows to NERSC and to keep a virtual desktop open while you work on things over days. Go to the [NERSC homepage](http://www.nersc.gov) and log in in the upper right with your nim account and passwd. Then you can go to this [page](http://www.nersc.gov/users/connecting-to-nersc/using-nx) and follow the instructions for downloading, installing and using NX.
+
+An important part of today's class on BASH programming is that everyone is using the bash shell. Please make sure to log into {NIM}(https://nim.nersc.gov), then go to ACTIONS on the top right, and select Change Shell. In the next window change everything to bash and save it.
