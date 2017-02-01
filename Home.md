@@ -15,3 +15,5 @@ Final thoughts on unix [here](https://c3.lbl.gov/nugent/talks/astro250/unix_at_n
 Also, you folks should be using NX to accelerate your X-Windows to NERSC and to keep a virtual desktop open while you work on things over days. Go to the [NERSC homepage](http://www.nersc.gov) and log in in the upper right with your nim account and passwd. Then you can go to this [page](http://www.nersc.gov/users/connecting-to-nersc/using-nx) and follow the instructions for downloading, installing and using NX.
 
 An important part of today's class on [BASH](https://c3.lbl.gov/nugent/talks/astro250/Bash.pdf) programming is that everyone is using the bash shell. Please make sure to log into [NIM](https://nim.nersc.gov), then go to ACTIONS on the top right, and select Change Shell. In the next window change everything to bash and save it.
+
+Also, as we are going to start this week doing things on the NERSC machines, please realize that they often go up and down both predictably and unpredictably. You can find out the status on this [page](http://www.nersc.gov/users/live-status).
