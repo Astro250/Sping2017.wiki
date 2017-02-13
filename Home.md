@@ -16,7 +16,8 @@ For those of you into either CMB and/or astro image processing, I highly recomme
 
 ---
 
-Final thoughts on unix [here](https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_2.pdf) and the brief overview of slurm by Helen He [here](https://c3.lbl.gov/nugent/talks/astro250/SLURM-NUG-Nov2015.pdf).
+Final thoughts on unix [here](https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_2.pdf) and the brief overview of slurm by Helen He [here](https://c3.lbl.gov/nugent/talks/astro250/SLURM-NUG-Nov2015.pdf). More info on [slurm](http://www.nersc.gov/users/computational-systems/cori/running-jobs/slurm-at-nersc-overview/) and the [scheduler](
+http://www.nersc.gov/users/announcements/featured-announcements/a-brief-primer-on-the-slurm-scheduler/).
 
 ---
 
