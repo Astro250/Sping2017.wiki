@@ -27,3 +27,7 @@ Also, you folks should be using NX to accelerate your X-Windows to NERSC and to 
 An important part of today's class on [BASH](https://c3.lbl.gov/nugent/talks/astro250/Bash.pdf) programming is that everyone is using the bash shell. Please make sure to log into [NIM](https://nim.nersc.gov), then go to ACTIONS on the top right, and select Change Shell. In the next window change everything to bash and save it.
 
 Also, as we are going to start this week doing things on the NERSC machines, please realize that they often go up and down both predictably and unpredictably. You can find out the status on this [page](http://www.nersc.gov/users/live-status).
+
+---
+
+The starter talks on MPI can be found [here](https://c3.lbl.gov/nugent/talks/astro250/mpi_1.pdf) and [here](https://c3.lbl.gov/nugent/talks/astro250/mpi_2.pdf). They are taken from an excellent set of talks given many years ago by Plamem Kratsev when he was at SDSU (he's now at Harvard and involved in several HPC projects including a DOE SciDAC program). 
