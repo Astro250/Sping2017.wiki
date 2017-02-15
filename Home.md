@@ -35,5 +35,5 @@ The starter talks on MPI can be found [here](https://c3.lbl.gov/nugent/talks/ast
 
 ---
 
-All the code have been compiled successfully in /project/projectdirs/astro250/class/code/mpi 
+All the MPI codes have been compiled successfully in /project/projectdirs/astro250/class/code/mpi 
 Copy them over and you can start playing with them.
