@@ -32,3 +32,8 @@ Also, as we are going to start this week doing things on the NERSC machines, ple
 ---
 
 The starter talks on MPI can be found [here](https://c3.lbl.gov/nugent/talks/astro250/mpi_1.pdf) and [here](https://c3.lbl.gov/nugent/talks/astro250/mpi_2.pdf). They are taken from an excellent set of talks given many years ago by Plamem Kratsev when he was at SDSU (he's now at Harvard and involved in several HPC projects including a DOE SciDAC program). 
+
+---
+
+All the code have been compiled successfully in /project/projectdirs/astro250/class/code/mpi 
+Copy them over and you can start playing with them.
