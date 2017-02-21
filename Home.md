@@ -37,3 +37,7 @@ The starter talks on MPI can be found [here](https://c3.lbl.gov/nugent/talks/ast
 
 All the MPI codes have been compiled successfully in /project/projectdirs/astro250/class/code/mpi 
 Copy them over and you can start playing with them.
+
+---
+
+Links to the OpenMP talk (originally done by Doug Sondak at Boston University) can be found [here](https://c3.lbl.gov/nugent/talks/astro250/openmp_2.ppt)
