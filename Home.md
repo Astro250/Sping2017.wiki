@@ -47,3 +47,5 @@ Links to the OpenMP talk (originally done by Doug Sondak at Boston University) c
 Please have a look at the NERSC web-pages on how to run in different configurations for the hybrid codes. They can be found [here](http://www.nersc.gov/users/computational-systems/cori/running-jobs/general-running-jobs-recommendations/).
 
 The talk on vectorization can be found [here](https://c3.lbl.gov/nugent/talks/astro250/vector.pptx)
+
+Also, for now I would use the [job script generator](https://my.nersc.gov/script_generator.php) at NERSC. I have a ticket in with them as to why it behaves the way it does, but for now I would *trust* them that they set it up right, even though the "c" value is always maxed out. This is a rather interesting question they are investigating as we speak.
