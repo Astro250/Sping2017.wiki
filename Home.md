@@ -41,3 +41,9 @@ Copy them over and you can start playing with them.
 ---
 
 Links to the OpenMP talk (originally done by Doug Sondak at Boston University) can be found [here](https://c3.lbl.gov/nugent/talks/astro250/openmp_2.ppt)
+
+---
+
+Please have a look at the NERSC web-pages on how to run in different configurations for the hybrid codes. They can be found [here](http://www.nersc.gov/users/computational-systems/cori/running-jobs/general-running-jobs-recommendations/).
+
+The talk on vectorization can be found [here](https://c3.lbl.gov/nugent/talks/astro250/vector.pptx)
