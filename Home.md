@@ -58,4 +58,7 @@ The talk on Makefiles can be found [here.](https://c3.lbl.gov/nugent/talks/astro
 
 Note a really good resource for Makefiles can be found [here.](https://www.gnu.org/software/make/manual/make.html)
 
+The directory I was playing with a Makfile in is here: /project/projectdirs/astro250/class/makefiles
+
+
 ---
