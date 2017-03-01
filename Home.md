@@ -49,3 +49,10 @@ Please have a look at the NERSC web-pages on how to run in different configurati
 The talk on vectorization can be found [here](https://c3.lbl.gov/nugent/talks/astro250/vector.pptx)
 
 Also, for now I would use the [job script generator](https://my.nersc.gov/script_generator.php) at NERSC. I have a ticket in with them as to why it behaves the way it does, but for now I would *trust* them that they set it up right, even though the "c" value is always maxed out. This is a rather interesting question they are investigating as we speak.
+
+Remember that if you start playing with the KNL's you might wish to have no more than 64 cores running. You can reserve 2 for the OS using #SBATCH -S 2.
+
+---
+
+The talk on Makefiles can be found [here](https://c3.lbl.gov/nugent/talks/astro250/UnixMakefiles.ppt)
+Note a really good resource for Makefiles can be found [here](https://www.gnu.org/software/make/manual/make.html)
