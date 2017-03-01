@@ -54,5 +54,8 @@ Remember that if you start playing with the KNL's you might wish to have no more
 
 ---
 
-The talk on Makefiles can be found [here](https://c3.lbl.gov/nugent/talks/astro250/UnixMakefiles.ppt)
-Note a really good resource for Makefiles can be found [here](https://www.gnu.org/software/make/manual/make.html)
+The talk on Makefiles can be found [here.](https://c3.lbl.gov/nugent/talks/astro250/UnixMakefiles.ppt)
+
+Note a really good resource for Makefiles can be found [here.](https://www.gnu.org/software/make/manual/make.html)
+
+---
