@@ -60,5 +60,9 @@ Note a really good resource for Makefiles can be found [here.](https://www.gnu.o
 
 The directory I was playing with a Makfile in is here: /project/projectdirs/astro250/class/makefiles
 
+And remember that you can compile in parallel  up to the number of cores (ncore) on the node you are on with: make -j ncore 
+
+
+
 
 ---
