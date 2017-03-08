@@ -74,7 +74,7 @@ The first science talk on [SYNAPPS](https://c3.lbl.gov/nugent/talks/astro250/tho
 ---
 ***Final Project***
 
-Here's the write-up of the [final project](https://c3.lbl.gov/nugent/talks/astro250/Final_Project_Astro-250.pdf). I'll go over it in class and answers any questions you have there or by e-mail.
+Here's the write-up of the [final project](https://c3.lbl.gov/nugent/talks/astro250/Final_Project_Astro-250.pdf). I'll go over it in class and answers any questions you have there or by e-mail. Project due Friday, May 5th 2017.
 
 ---
 
