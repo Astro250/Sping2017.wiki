@@ -68,10 +68,15 @@ Woo-Sun's Parallel Debugger talk can be found [here.](https://c3.lbl.gov/nugent/
 
 -------
 
-The first science talk on [SYNAPPS](https://c3.lbl.gov/nugent/talks/astro250/thomas_2015.pdf). The code has been compiled and placed in /project/projectdirs/astro250/es. Holler if you want me to show you how to use it more. I am going to place some example files in there.
+The first science talk on [SYNAPPS](https://c3.lbl.gov/nugent/talks/astro250/thomas_2015.pdf). The code has been compiled and placed in /project/projectdirs/astro250/es. Holler if you want me to show you how to use it more. I am going to place some example files in there in the "runs" subdirecotry.
 
 
 ---
 ***Final Project***
 
 Here's the write-up of the [final project](https://c3.lbl.gov/nugent/talks/astro250/Final_Project_Astro-250.pdf). I'll go over it in class and answers any questions you have there or by e-mail.
+
+---
+
+Here's the talk on [Docker/Shifter](https://c3.lbl.gov/nugent/talks/astro250/Shifter_Tutorial_Seminar.pptx). More on the demo can be found [here](https://github.com/NERSC/2016-11-14-sc16-Container-Tutorial)
+
