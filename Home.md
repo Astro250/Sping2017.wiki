@@ -62,7 +62,13 @@ The directory I was playing with a Makfile in is here: /project/projectdirs/astr
 
 And remember that you can compile in parallel  up to the number of cores (ncore) on the node you are on with: make -j ncore 
 
+---
 
+Woo-Sun's Parallel Debugger talk can be found [here.](https://c3.lbl.gov/nugent/talks/astro250/ParallelDebuggingTools-201702.ppt), and the info on IPM at NERSC is [here](http://www.nersc.gov/users/software/performance-and-debugging-tools/ipm). I strongly suggest you compile all your codes with this to monitor the times it takes to run it and where the time is being spent.
+
+-------
+
+The first science talk on [SYNAPPS](https://c3.lbl.gov/nugent/talks/astro250/thomas_2015.pdf). The code has been compiled and placed in /project/projectdirs/astro250/es. Holler if you want me to show you how to use it more. I am going to place some example files in there.
 
 
 ---
