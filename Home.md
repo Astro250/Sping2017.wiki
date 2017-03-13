@@ -83,6 +83,8 @@ Here's the talk on [Docker/Shifter](https://c3.lbl.gov/nugent/talks/astro250/Shi
 ---
 
 Our reservations have been created -- they are called them astro250m and astro250w (for Monday and Wednesday respectively). To use the reservation you just have to add --reservation=astro250m either on the job submit line or in the script as one of the #SBATCH directives.
+
+`salloc -N 1 -p debug -t 00:30:00 -C haswell --account=m2218 --reservation=astro250m`
  
 ---
 
