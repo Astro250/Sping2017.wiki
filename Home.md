@@ -98,4 +98,14 @@ Then you want to:
 
 `conda create -p $HOME/ytnersc yt`
 
-Now 
+Now you can activate it and install some more:
+
+`source activate $HOME/ytnersc`
+
+`conda install mpi4py ipython jupyter`
+
+To shut this down you can do a:
+
+`source deactivate`
+
+Now we want to make this visible from the NERSC ipython/jupyter [hub](https://ipython.nersc.gov/hub/login).
