@@ -120,6 +120,7 @@ If you named it ytnersc, then you:
 
 `cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
 
-`vim ~/.ipython/kernels/ytnersc/`
+And then edit the file any which way you want to have it point to the right directory, not /global/homes/n/nugent:
 
-And change the nugent directory to your own.
+`vim ~/.ipython/kernels/ytnersc/kernel.json`
+
