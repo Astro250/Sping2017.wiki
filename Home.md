@@ -98,13 +98,13 @@ First thing, log into cori and then:
 
 Then you want to:
 
-`conda create -p $HOME/ytnersc yt`
+`conda create -p $HOME/ytnersc mpi4py`
 
 Now you can activate it and install some more:
 
 `source activate $HOME/ytnersc`
 
-`conda install mpi4py ipython jupyter`
+`conda install yt ipython jupyter`
 
 To shut this down you can do a:
 
