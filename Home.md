@@ -89,3 +89,13 @@ Our reservations have been created -- they are called them astro250m and astro25
 Fun with python and jupyter at NERSC...
 
 So here are some things we should all fire up for playing with the data sets we are going to be seeing over the next few weeks. First off, the link to the NERSC pages on [python](http://www.nersc.gov/users/data-analytics/data-analytics/python). In particular I like to use the anaconda-python. We are all going to get this installed and play with [yt](http://yt-project.org) through it.
+
+First thing, log into cori and then: 
+
+`module load python/2.7-anaconda`
+
+Then you want to:
+
+`conda create -p $HOME/ytnersc yt`
+
+Now 
