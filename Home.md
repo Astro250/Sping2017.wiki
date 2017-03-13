@@ -117,7 +117,9 @@ Grab this [file](https://c3.lbl.gov/nugent/talks/astro250/kernel.json) and copy 
 If you named it ytnersc, then you:
 
 `mkdir -p ~/.ipython/kernels/ytnersc`
+
 `cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
+
 `vim ~/.ipython/kernels/ytnersc/`
 
 And change the nugent directory to your own.
