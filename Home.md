@@ -109,3 +109,15 @@ To shut this down you can do a:
 `source deactivate`
 
 Now we want to make this visible from the NERSC ipython/jupyter [hub](https://ipython.nersc.gov/hub/login).
+
+Do the following:
+
+Grab this [file](https://c3.lbl.gov/nugent/talks/astro250/kernel.json) and copy it over to you NERSC home directory. You can also get it from /project/projectdirs/astro250/python/kernel.json
+
+If you named it ytnersc, then you:
+
+`mkdir -p ~/.ipython/kernels/ytnersc`
+`cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
+`vim ~/.ipython/kernels/ytnersc/`
+
+And change the nugent directory to your own.
