@@ -84,3 +84,8 @@ Here's the talk on [Docker/Shifter](https://c3.lbl.gov/nugent/talks/astro250/Shi
 
 Our reservations have been created -- they are called them astro250m and astro250w (for Monday and Wednesday respectively). To use the reservation you just have to add --reservation=astro250m either on the job submit line or in the script as one of the #SBATCH directives.
  
+---
+
+Fun with python and jupyter at NERSC...
+
+So here are some things we should all fire up for playing with the data sets we are going to be seeing over the next few weeks. First off, the link to the NERSC pages on [python](http://www.nersc.gov/users/data-analytics/data-analytics/python). In particular I like to use the anaconda-python. We are all going to get this installed and play with [yt](http://yt-project.org) through it.
