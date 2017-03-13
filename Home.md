@@ -80,3 +80,7 @@ Here's the write-up of the [final project](https://c3.lbl.gov/nugent/talks/astro
 
 Here's the talk on [Docker/Shifter](https://c3.lbl.gov/nugent/talks/astro250/Shifter_Tutorial_Seminar.pptx). More on the demo can be found [here](https://github.com/NERSC/2016-11-14-sc16-Container-Tutorial)
 
+---
+
+Our reservations have been created -- they are called them astro250m and astro250w (for Monday and Wednesday respectively). To use the reservation you just have to add --reservation=astro250m either on the job submit line or in the script as one of the #SBATCH directives.
+ 
