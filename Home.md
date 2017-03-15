@@ -98,13 +98,7 @@ First thing, log into cori and then:
 
 Then you want to:
 
-`conda create -p $HOME/ytnersc mpi4py`
-
-Now you can activate it and install some more:
-
-`source activate $HOME/ytnersc`
-
-`conda install yt ipython jupyter`
+source activate /project/projectdirs/astro250/ytnersc
 
 To shut this down you can do a:
 
@@ -116,13 +110,12 @@ Do the following:
 
 Grab this [file](https://c3.lbl.gov/nugent/talks/astro250/kernel.json) and copy it over to you NERSC home directory. You can also get it from /project/projectdirs/astro250/python/kernel.json
 
-If you named it ytnersc, then you:
+Then you:
 
 `mkdir -p ~/.ipython/kernels/ytnersc`
 
 `cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
 
-And then edit the file any which way you want to have it point to the right directory, not /global/homes/n/nugent:
+Then when you go to the ipython.nersc.gov service you can fire up the ytnersc kernel.
 
-`vim ~/.ipython/kernels/ytnersc/kernel.json`
-
+----
