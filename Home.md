@@ -116,6 +116,7 @@ Then you:
 
 `cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
 
-Then when you go to the ipython.nersc.gov service you can fire up the ytnersc kernel.
+Then when you go to the ipython [service](https:ipython.nersc.gov) you can fire up the ytnersc kernel. I have placed a notebook file that you can fire up located here: /project/projectdirs/astro250/python/Nyx_test.ipynb
+
 
 ----
