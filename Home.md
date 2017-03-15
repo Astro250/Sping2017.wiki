@@ -98,7 +98,7 @@ First thing, log into cori and then:
 
 Then you want to:
 
-source activate /project/projectdirs/astro250/ytnersc
+`source activate /project/projectdirs/astro250/ytnersc`
 
 To shut this down you can do a:
 
