@@ -120,3 +120,5 @@ Then when you go to the ipython [service](https://ipython.nersc.gov) you can fir
 
 
 ----
+Zarija Lukić's talk on Gadget can be found [here](https://c3.lbl.gov/nugent/talks/astro250/nbody-gadget.pdf).
+
