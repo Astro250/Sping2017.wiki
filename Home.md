@@ -125,3 +125,7 @@ Zarija Lukić's talk on Gadget can be found [here](https://c3.lbl.gov/nugent/tal
 ----
 
 Here are the talks wrt AMR by Ann Almgren ([Why AMR in Astro](https://c3.lbl.gov/nugent/talks/astro250/Astro_250_Almgren.ppt), [Intro to AMR](https://c3.lbl.gov/nugent/talks/astro250/AlmgrenHIPACC_July2011.pdf), and [Multigrid](https://c3.lbl.gov/nugent/talks/astro250/almgren_072511.pdf)). 
+
+And here is the cool command to get your energy usage on cori. myjobid, is just the SLURM jobid of your run. 
+
+`sacct -j myjobid --noconvert -o jobid,JobName,NNodes,ConsumedEnergyRAW,Elapsed`
