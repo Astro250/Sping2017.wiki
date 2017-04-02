@@ -108,16 +108,13 @@ Now we want to make this visible from the NERSC ipython/jupyter [hub](https://ip
 
 Do the following:
 
-Grab this [file](https://c3.lbl.gov/nugent/talks/astro250/kernel.json) and copy it over to you NERSC home directory. You can also get it from /project/projectdirs/astro250/python/kernel.json
-
-Then you:
+`cd $HOME`
 
 `mkdir -p ~/.ipython/kernels/ytnersc`
 
 `cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
 
-Then when you go to the ipython [service](https://ipython.nersc.gov) you can fire up the ytnersc kernel. I have placed a notebook file that you can fire up located here: /project/projectdirs/astro250/python/Nyx_test.ipynb
-
+Then when you go to the ipython [service](https://ipython.nersc.gov) you can fire up the ytnersc kernel which you will see under the "new" button on the top right. I have placed a notebook file that you can fire up located here: /project/projectdirs/astro250/python/Nyx_test.ipynb
 
 ----
 Zarija Lukić's talk on Gadget can be found [here](https://c3.lbl.gov/nugent/talks/astro250/nbody-gadget.pdf).
