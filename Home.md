@@ -148,7 +148,9 @@ And now you are going to have to witch over to the gnu compilers. This you can d
 
 `module swap PrgEnv-intel PrgEnv-gnu`
 
-and now you can type 'make' and you should be good to go with your own version - Castro2d.gnu.MPI.ex
+and now you should be good to go with the version of the code here - Castro2d.gnu.MPI.ex
+
+(you can also type 'make' if you have any problem with the below to make sure you are set up right)
 
 I want you to run the problem once with no refinement, and once with at least two levels tagged for refinement in any manner you like. As Abi mentioned in class you will need to have MPI and the gnu compilers set up, email her if you have trouble with this. 
 
