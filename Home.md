@@ -128,7 +128,7 @@ And here is the cool command to get your energy usage on cori. myjobid, is just 
 `sacct -j myjobid --noconvert -o jobid,JobName,NNodes,ConsumedEnergyRAW,Elapsed`
 
 ----
-Homework 3 (for the week of April 3rd):
+Homework 3 (for the week of April 3rd - due date is Sunday April 9th):
 
 So here's something to keep you busy while I tour the east coast colleges with my daughter. Abi will be around during normal class hours to help you out.
 
