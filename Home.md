@@ -126,3 +126,57 @@ Here are the talks wrt AMR by Ann Almgren ([Why AMR in Astro](https://c3.lbl.gov
 And here is the cool command to get your energy usage on cori. myjobid, is just the SLURM jobid of your run. 
 
 `sacct -j myjobid --noconvert -o jobid,JobName,NNodes,ConsumedEnergyRAW,Elapsed`
+
+----
+Homework 3 (for the week of April 3rd):
+
+So here's something to keep you busy while I tour the east coast colleges with my daughter. Abi will be around during normal class hours to help you out.
+
+We are going to be playing with CASTRO and the Kelvin-Helmholtz problem they have set up. This is taken from: https://arxiv.org/abs/1111.1764 
+
+Log into cori.
+
+Start by copying the directory '/project/projectdirs/astro250/GitCode/Castro/Exec/hydro_tests/KH' to your $HOME directory. This will allow you to see it from yt which we will need for later. 
+
+`cp -r /project/projectdirs/astro250/GitCode/Castro/Exec/hydro_tests/KH $HOME/`
+
+cd into the directory
+
+`cd KH`
+
+And now you are going to have to witch over to the gnu compilers. This you can do with a:
+
+`module swap PrgEnv-intel PrgEnv-gnu`
+
+and now you can type 'make' and you should be good to go with your own version - Castro2d.gnu.MPI.ex
+
+I want you to run the problem once with no refinement, and once with at least two levels tagged for refinement in any manner you like. As Abi mentioned in class you will need to have MPI and the gnu compilers set up, email her if you have trouble with this. 
+
+You can adjust the problem parameters using two files: 
+
+In 'inputs.2d':
+Here you will need to adjust the maximum number of refinement levels allowed by changing:
+     amr.max_level  (when this = 0 points to no refinement and = # allows for #+1 levels).
+
+You will also need to play with the parameters in the 'probin' file. Here you can adjust the fluid parameters, such as the density of each layer as well as control how you tag for refinement. I want you to fill in the tagging criterion however you see fit.
+
+&tagging
+     dengrad = (tagging criterion for when density changes, at what value of the gradient of density should we tag for refinement)
+     dengrad_max_level = (how many levels of refinement can we reach through the density gradient criterion, this must be <= your amr.max_level)
+/
+You can also play with the equivalent velgrad, and velgrad_max_level.
+
+This simulation should run on 1 node and 32 cores for < 10 min. Please don't refine past 3 levels just for computer resources sake. You can grab an interactive node to do this, it should only take a few minutes to run. 
+
+`salloc -N 1 -p debug -t 00:30:00 -C haswell`
+
+Run the problem while pointing to you inputs file:
+
+`srun -n # ./Castro2d.gnu.MPI.ex inputs.2d` 
+
+until t=2.0s. This is controlled with the 'stop_time' variable in the inputs.2d
+
+
+Plot up the final plt_file using the yt notebook. I would like you to upload two images into your github repository, one with the grid displayed and one without for both your unrefined case and any refinements you try. Feel free to have fun with yt, play with some of the new color maps for matplotlib, etc. I would also like a text file describing your choice of refinement criteria. 
+
+Note: in the problem above the instability is perturbed with a single frequency, so this case should be linear and remain smooth. However, the AMR seems to be seeding small scale perturbations that you may see as you refine the problem. IF you would like to examine a non-linear Kelvin-Helmholtz (which will look a lot more interesting) take a look at problem 5, taken from a group here at berkeley: https://arxiv.org/abs/1509.03630 This problem can be run the same way but using the inputs.2d.p5 and corresponding probin.p5 parameters.
