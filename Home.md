@@ -172,11 +172,10 @@ This simulation should run on 1 node and 32 cores for < 10 min. Please don't ref
 
 Run the problem while pointing to you inputs file:
 
-`srun -n # ./Castro2d.gnu.MPI.ex inputs.2d` 
+`srun -n 32 ./Castro2d.gnu.MPI.ex inputs.2d` 
 
 until t=2.0s. This is controlled with the 'stop_time' variable in the inputs.2d
 
+Plot up the final plt_file using the yt notebook (see the instructions above). I would like you to upload two images into your github repository, one with the grid displayed and one without for both your unrefined case and any refinements you try. Feel free to have fun with yt, play with some of the new color maps for matplotlib, etc. I would also like a text file describing your choice of refinement criteria. I've created a simple yt notebook you can fire up to look at two of the runs Abi has done already in /project/projectdirs/astro250/python/CASTRO.ipynb
 
-Plot up the final plt_file using the yt notebook. I would like you to upload two images into your github repository, one with the grid displayed and one without for both your unrefined case and any refinements you try. Feel free to have fun with yt, play with some of the new color maps for matplotlib, etc. I would also like a text file describing your choice of refinement criteria. 
-
-Note: in the problem above the instability is perturbed with a single frequency, so this case should be linear and remain smooth. However, the AMR seems to be seeding small scale perturbations that you may see as you refine the problem. IF you would like to examine a non-linear Kelvin-Helmholtz (which will look a lot more interesting) take a look at problem 5, taken from a group here at berkeley: https://arxiv.org/abs/1509.03630 This problem can be run the same way but using the inputs.2d.p5 and corresponding probin.p5 parameters.
+Note: in the problem above the instability is perturbed with a single frequency, so this case should be linear and remain smooth. However, the AMR seems to be seeding small scale perturbations that you may see as you refine the problem. IF you would like to examine a non-linear Kelvin-Helmholtz (which will look a lot more interesting) take a look at problem 5, taken from a group here at Berkeley: https://arxiv.org/abs/1509.03630 This problem can be run the same way but using the inputs.2d.p5 and corresponding probin.p5 parameters.
