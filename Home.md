@@ -203,3 +203,17 @@ until `t=2.0s`. This is controlled with the 'stop_time' variable in the `inputs.
 Plot up the final `plt_file` using the yt notebook (see the instructions above). I would like you to upload two images into your github repository, one with the grid displayed and one without for both your unrefined case and any refinements you try. Feel free to have fun with yt, play with some of the new color maps for matplotlib, etc. I would also like a text file describing your choice of refinement criteria. I've created a simple yt notebook you can fire up to look at two of the runs Abi has done already in `/project/projectdirs/astro250/python/CASTRO.ipynb`
 
 Note: in the problem above the instability is perturbed with a single frequency, so this case should be linear and remain smooth. However, the AMR seems to be seeding small scale perturbations that you may see as you refine the problem. *IF* you would like to examine a non-linear Kelvin-Helmholtz (which will look a lot more interesting) take a look at problem 5, taken from a group here at Berkeley: <https://arxiv.org/abs/1509.03630>. This problem can be run the same way but using the `inputs.2d.p5` and corresponding `probin.p5` parameters.
+
+---
+
+Something that came up in class today. You'll either have to move your plt files to a new directory before running again with refinement, or edit your input file so they plot under a new name instead of overwriting your previous run. You can do that in `inputs.2d`, by changing the root names of the chekpoint and plotfiles:
+
+```yml
+# CHECKPOINT FILES
+
+amr.check_file      = chk_   # root name of checkpoint file
+
+# PLOTFILES
+
+amr.plot_file       = plt_       # root name of plotfile
+```
