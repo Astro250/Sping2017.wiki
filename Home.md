@@ -155,7 +155,7 @@ cd into the directory
 cd KH
 ```
 
-And now you are going to have to witch over to the gnu compilers. This you can do with:
+And now you are going to have to switch over to the gnu compilers. This you can do with:
 
 ```bash
 module swap PrgEnv-intel PrgEnv-gnu
