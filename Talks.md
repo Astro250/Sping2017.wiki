@@ -1,0 +1,47 @@
+# Here I will post talks for you at NERSC.
+
+## NERSC Overview
+
+The first talk which overviews NERSC can be found [here](https://c3.lbl.gov/nugent/talks/astro250/NERSC-Overview-Astro250.pdf).
+
+The next talk on unix at NERSC can be found [here](https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_1.pdf).
+
+## UNIX & SLURM
+
+Final thoughts on unix [here](https://c3.lbl.gov/nugent/talks/astro250/unix_at_nersc_2.pdf) and the brief overview of slurm by Helen He [here](https://c3.lbl.gov/nugent/talks/astro250/SLURM-NUG-Nov2015.pdf). More info on [slurm](http://www.nersc.gov/users/computational-systems/cori/running-jobs/slurm-at-nersc-overview/) and the [scheduler](http://www.nersc.gov/users/announcements/featured-announcements/a-brief-primer-on-the-slurm-scheduler/).
+
+## MPI
+
+The starter talks on MPI can be found [here](https://c3.lbl.gov/nugent/talks/astro250/mpi_1.pdf) and [here](https://c3.lbl.gov/nugent/talks/astro250/mpi_2.pdf). They are taken from an excellent set of talks given many years ago by Plamem Kratsev when he was at SDSU (he's now at Harvard and involved in several HPC projects including a DOE SciDAC program). 
+
+## OpenMP
+
+Links to the OpenMP talk (originally done by Doug Sondak at Boston University) can be found [here](https://c3.lbl.gov/nugent/talks/astro250/openmp_2.ppt)
+
+## Vectorization
+
+The talk on vectorization can be found [here](https://c3.lbl.gov/nugent/talks/astro250/vector.pptx)
+
+## Makefile
+
+The talk on Makefiles can be found [here.](https://c3.lbl.gov/nugent/talks/astro250/UnixMakefiles.ppt)
+
+
+Note a really good resource for Makefiles can be found [here.](https://www.gnu.org/software/make/manual/make.html)
+
+The directory I was playing with a Makfile in is here: /project/projectdirs/astro250/class/makefiles
+
+And remember that you can compile in parallel  up to the number of cores (ncore) on the node you are on with: make -j ncore 
+
+
+## Profiling on NERSC
+
+Woo-Sun's Parallel Debugger talk can be found [here.](https://c3.lbl.gov/nugent/talks/astro250/ParallelDebuggingTools-201702.ppt), and the info on IPM at NERSC is [here](http://www.nersc.gov/users/software/performance-and-debugging-tools/ipm). I strongly suggest you compile all your codes with this to monitor the times it takes to run it and where the time is being spent.
+
+## SYNAPPS
+
+The first science talk on [SYNAPPS](https://c3.lbl.gov/nugent/talks/astro250/thomas_2015.pdf). The code has been compiled and placed in /project/projectdirs/astro250/es. Holler if you want me to show you how to use it more. I am going to place some example files in there in the "runs" subdirecotry.
+
+## Docker and Shifter
+
+Here's the talk on [Docker/Shifter](https://c3.lbl.gov/nugent/talks/astro250/Shifter_Tutorial_Seminar.pptx). More on the demo can be found [here](https://github.com/NERSC/2016-11-14-sc16-Container-Tutorial)
