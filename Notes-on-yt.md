@@ -27,14 +27,3 @@ Do the following:
 `cp /project/projectdirs/astro250/python/kernel.json ~/.ipython/kernels/ytnersc/`
 
 Then when you go to the ipython [service](https://ipython.nersc.gov) you can fire up the ytnersc kernel which you will see under the "new" button on the top right. I have placed a notebook file that you can fire up located here: /project/projectdirs/astro250/python/Nyx_test.ipynb
-
-----
-Zarija Lukić's talk on Gadget can be found [here](https://c3.lbl.gov/nugent/talks/astro250/nbody-gadget.pdf).
-
-----
-
-Here are the talks wrt AMR by Ann Almgren ([Why AMR in Astro](https://c3.lbl.gov/nugent/talks/astro250/Astro_250_Almgren.ppt), [Intro to AMR](https://c3.lbl.gov/nugent/talks/astro250/AlmgrenHIPACC_July2011.pdf), and [Multigrid](https://c3.lbl.gov/nugent/talks/astro250/almgren_072511.pdf)). 
-
-And here is the cool command to get your energy usage on cori. myjobid, is just the SLURM jobid of your run. 
-
-`sacct -j myjobid --noconvert -o jobid,JobName,NNodes,ConsumedEnergyRAW,Elapsed`
