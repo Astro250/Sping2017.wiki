@@ -36,3 +36,9 @@ Remember that if you start playing with the KNL's you might wish to have no more
 Our reservations have been created -- they are called them astro250m and astro250w (for Monday and Wednesday respectively). To use the reservation you just have to add --reservation=astro250m either on the job submit line or in the script as one of the #SBATCH directives.
 
 `salloc -N 1 -p debug -t 00:30:00 -C haswell --account=m2218 --reservation=astro250m`
+
+## Energy Used on NERSC
+
+And here is the cool command to get your energy usage on cori. myjobid, is just the SLURM jobid of your run. 
+
+`sacct -j myjobid --noconvert -o jobid,JobName,NNodes,ConsumedEnergyRAW,Elapsed`
