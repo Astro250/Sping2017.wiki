@@ -45,3 +45,11 @@ The first science talk on [SYNAPPS](https://c3.lbl.gov/nugent/talks/astro250/tho
 ## Docker and Shifter
 
 Here's the talk on [Docker/Shifter](https://c3.lbl.gov/nugent/talks/astro250/Shifter_Tutorial_Seminar.pptx). More on the demo can be found [here](https://github.com/NERSC/2016-11-14-sc16-Container-Tutorial)
+
+## Gadget
+
+Zarija Lukić's talk on Gadget can be found [here](https://c3.lbl.gov/nugent/talks/astro250/nbody-gadget.pdf).
+
+## AMR
+
+Here are the talks wrt AMR by Ann Almgren ([Why AMR in Astro](https://c3.lbl.gov/nugent/talks/astro250/Astro_250_Almgren.ppt), [Intro to AMR](https://c3.lbl.gov/nugent/talks/astro250/AlmgrenHIPACC_July2011.pdf), and [Multigrid](https://c3.lbl.gov/nugent/talks/astro250/almgren_072511.pdf)).
