@@ -4,7 +4,7 @@
 - Some useful notes in [[Notes]]
     - a particular useful note on yt is on a separate page [[Notes on yt]]
 - [[HWs and Project]]
-- [[Last year's topics]] for reference
+- For the following classes, see [[This year's topics]]. Also see [[Last year's topics]] for reference
 
 ---
 
