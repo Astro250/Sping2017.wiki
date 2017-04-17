@@ -53,3 +53,11 @@ Zarija Lukić's talk on Gadget can be found [here](https://c3.lbl.gov/nugent/tal
 ## AMR
 
 Here are the talks wrt AMR by Ann Almgren ([Why AMR in Astro](https://c3.lbl.gov/nugent/talks/astro250/Astro_250_Almgren.ppt), [Intro to AMR](https://c3.lbl.gov/nugent/talks/astro250/AlmgrenHIPACC_July2011.pdf), and [Multigrid](https://c3.lbl.gov/nugent/talks/astro250/almgren_072511.pdf)).
+
+## Neuromorphic Computing
+
+This is Rebecca Carney's [talk](https://c3.lbl.gov/nugent/talks/astro250/neuro.pdf) on IBM TrueNorth and neuromorphic computing.
+
+## CMB
+
+Here's Julian Borrill's [talk](https://c3.lbl.gov/nugent/talks/astro250/cmb.pdf) on CMB data analysis past, present and future. 
