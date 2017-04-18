@@ -61,3 +61,7 @@ This is Rebecca Carney's [talk](https://c3.lbl.gov/nugent/talks/astro250/neuro.p
 ## CMB
 
 Here's Julian Borrill's [talk](https://c3.lbl.gov/nugent/talks/astro250/cmb.pdf) on CMB data analysis past, present and future. 
+
+## Nyx and Vectorization on Cori II
+
+Here is Brian's [talk](https://c3.lbl.gov/nugent/talks/astro250/nyx.pdf) on Cori II with Nyx and some general comments on vectorization.
