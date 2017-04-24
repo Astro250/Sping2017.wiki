@@ -65,3 +65,7 @@ Here's Julian Borrill's [talk](https://c3.lbl.gov/nugent/talks/astro250/cmb.pdf)
 ## Nyx and Vectorization on Cori II
 
 Here is Brian's [talk](https://c3.lbl.gov/nugent/talks/astro250/nyx.pdf) on Cori II with Nyx and some general comments on vectorization.
+
+## A talk on GPU's by Debbie Bard
+
+Here's Debbie's [talk](https://c3.lbl.gov/nugent/talks/astro250/Astro250-GPU-noGB.pdf) on GPU's. Unfortunately we will have to wait on the stuff wrt the Gordon Bell Prize submission until later, but I will add the link to the paper when I can.
