@@ -36,7 +36,7 @@ And remember that you can compile in parallel  up to the number of cores (ncore)
 
 ## Profiling on NERSC
 
-Woo-Sun's Parallel Debugger talk can be found [here.](https://c3.lbl.gov/nugent/talks/astro250/ParallelDebuggingTools-201702.ppt), and the info on IPM at NERSC is [here](http://www.nersc.gov/users/software/performance-and-debugging-tools/ipm). I strongly suggest you compile all your codes with this to monitor the times it takes to run it and where the time is being spent.
+Woo-Sun's Parallel Debugger talk can be found [here.](https://c3.lbl.gov/nugent/talks/astro250/ParallelDebuggingTools-201702.pdf), and the info on IPM at NERSC is [here](http://www.nersc.gov/users/software/performance-and-debugging-tools/ipm). I strongly suggest you compile all your codes with this to monitor the times it takes to run it and where the time is being spent.
 
 ## SYNAPPS
 
