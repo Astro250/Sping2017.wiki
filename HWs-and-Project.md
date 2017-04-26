@@ -87,3 +87,17 @@ amr.check_file      = chk_   # root name of checkpoint file
 
 amr.plot_file       = plt_       # root name of plotfile
 ```
+
+## HW 2
+
+
+
+## HW 1
+
+Here's the link to the first homework assignment.
+
+https://classroom.github.com/assignment-invitations/73ff690eb33b72c056ae80e4316f42b6
+
+This will work on edison only for now!
+
+Please try to fire this up. I had to change the path for everything to point to my scratch directory on edison. Give it a whirl and holler at Abi or I if there are any issues.
