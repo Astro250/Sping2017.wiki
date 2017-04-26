@@ -69,3 +69,11 @@ Here is Brian's [talk](https://c3.lbl.gov/nugent/talks/astro250/nyx.pdf) on Cori
 ## A talk on GPU's by Debbie Bard
 
 Here's Debbie's [talk](https://c3.lbl.gov/nugent/talks/astro250/Astro250-GPU-noGB.pdf) on GPU's. Unfortunately we will have to wait on the stuff wrt the Gordon Bell Prize submission until later, but I will add the link to the paper when I can.
+
+## Jupyter parallel notebook
+
+The talk by Yu Feng on how to do n-body sims in parallel through the jupyter notebook at NERSC using [python](https://c3.lbl.gov/nugent/talks/astro250/astro-250-nbody.svg). Remember that all of his code can be found in /project/projectdirs/astro250/yfeng
+
+## HDF5
+
+Here are some great talks by Quincey on HDF5. We have an [intro](https://c3.lbl.gov/nugent/talks/astro250/HDF5-Intro.pptx), an [overview](https://c3.lbl.gov/nugent/talks/astro250/HDF5-Parallel-Overview.pptx) talk on parallel HDF5 along with a more [detailed](https://c3.lbl.gov/nugent/talks/astro250/HDF5-Parallel-Detailed.pptx) talk and finally an HPC [example](https://c3.lbl.gov/nugent/talks/astro250/HPC_example.pptx).
